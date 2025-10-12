@@ -1,0 +1,88 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Georgia, serif;
+  color: #FFFFFF;
+  background-color: hsl(0, 11%, 22%);
+  padding-top: 125px;
+}
+
+header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background-color: hsl(0, 10%, 12%);
+  display: flex;
+  justify-content: flex-start;
+  gap: 40px;
+  align-items: center;
+  padding: 10px 80px;
+  z-index: 1000;
+}
+header nav ul {
+  display: flex;
+  list-style: none;
+  gap: 40px;
+}
+header nav ul li a {
+  text-decoration: none;
+  color: #FFFFFF;
+  font-size: 20px;
+  position: relative;
+  transition: color 0.3s;
+}
+header nav ul li a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -5px;
+  width: 0%;
+  height: 2px;
+  background-color: lab(72.57% 25.32 63.6);
+  transition: width 0.3s ease;
+}
+header nav ul li a:hover {
+  color: lab(72.57% 25.32 63.6);
+}
+header nav ul li a:hover::after {
+  width: 100%;
+}
+
+.nana {
+  height: 100vh;
+  background: url("../img/bg.jpg") center/cover no-repeat;
+  position: relative;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+}
+.nana::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+  z-index: 1;
+}
+.nana h1 {
+  margin-bottom: 20px;
+  color: lab(72.57% 25.32 63.6);
+  position: relative;
+  z-index: 2;
+  font-size: 50px;
+}
+.nana p {
+  max-width: 800px;
+  color: #FFFFFF;
+  position: relative;
+  z-index: 2;
+  font-size: 28px;
+}
+
+/*# sourceMappingURL=main.css.map */

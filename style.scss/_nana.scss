@@ -1,0 +1,98 @@
+@use 'variables' as v;
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+    font-family: Georgia, serif;
+    color: v.$white-text;
+    background-color: v.$choco-dark;
+    padding-top: 125px;
+}
+
+header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: v.$dark;
+    display: flex;
+    justify-content: flex-start;
+    gap: 40px;
+    align-items: center;
+    padding: 10px 80px;
+    z-index: 1000;
+
+
+    nav ul {
+        display: flex;
+        list-style: none;
+        gap: 40px;
+
+        li a {
+            text-decoration: none;
+            color: v.$white-text;
+            font-size: 20px;
+            position: relative;
+            transition: color 0.3s;
+
+            &::after {
+                content: "";
+                position: absolute;
+                left: 0;
+                bottom: -5px;
+                width: 0%;
+                height: 2px;
+                background-color: v.$choco-light;
+                transition: width 0.3s ease;
+            }
+
+            &:hover {
+                color: v.$choco-light;
+
+                &::after {
+                    width: 100%;
+                }
+
+            }
+        }
+    }
+}
+
+.nana {
+    height: 100vh;
+    background: url("../img/bg.jpg") center/cover no-repeat;
+    position: relative;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+
+    &::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background: rgba(0, 0, 0, 0.5);
+        z-index: 1;
+    }
+
+    h1 {
+        margin-bottom: 20px;
+        color: v.$choco-light;
+        position: relative;
+        z-index: 2;
+        font-size: 50px;
+    }
+
+        p {
+            max-width: 800px;
+            color: v.$white-text;
+            position: relative;
+            z-index: 2;
+            font-size: 28px;
+        }
+}
