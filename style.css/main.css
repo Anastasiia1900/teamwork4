@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 * {
   margin: 0;
   padding: 0;
@@ -133,8 +132,6 @@ header nav ul li a:hover::after {
   flex-direction: column;
 }
 
-/*# sourceMappingURL=main.css.map */
-=======
 body {
   background-color: #f9f2ec;
   margin: 0;
@@ -155,8 +152,7 @@ body {
   top: 70px;
   left: 250px;
   font-size: 40px;
-  -webkit-box-shadow: 0 0 50px black;
-          box-shadow: 0 0 50px black;
+  box-shadow: 0 0 50px black;
 }
 .andriy1 .go {
   background-color: #ffe3c3;
@@ -246,10 +242,10 @@ body {
   width: 339px;
 }
 .andriy2 img {
-  -webkit-box-shadow: 0 0 30px hsl(0, 11%, 22%);
-          box-shadow: 0 0 30px hsl(0, 11%, 22%);
+  box-shadow: 0 0 30px hsl(0, 11%, 22%);
   border-radius: 20px;
   width: 300px;
   height: 400px;
 }
->>>>>>> Andriy
+
+/*# sourceMappingURL=main.css.map */
