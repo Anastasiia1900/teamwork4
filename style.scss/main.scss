@@ -37,6 +37,7 @@ body {
 }
 
 .footer {
+  position: relative;
   display: flex;
   justify-content: space-between;
   background-color: $choco-dark;
